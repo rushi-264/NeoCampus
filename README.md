@@ -241,7 +241,7 @@ What makes NeoCampus stand out:
 
 ### 1️⃣ Clone
 ```bash
-git clone https://github.com/sarangwagh04/NeoCampus.git
+git clone https://github.com/rushi-264/NeoCampus.git
 cd NeoCampus
 ```
 
