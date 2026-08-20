@@ -353,12 +353,12 @@ Contributions are welcome! See [`NEWCOMER_GUIDE.md`](./NEWCOMER_GUIDE.md) for co
 
 <div align="center">
 
-**Sarang Wagh**
+**Rushikesh Rajarupe**
 *B.E. Computer Science & Design Engineering*
 *Vithalrao Vikhe Patil College of Engineering, Ahilyanagar, India*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarangwagh04/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarangwagh04)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rd-r12/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rushi-264)
 
 ---
 
